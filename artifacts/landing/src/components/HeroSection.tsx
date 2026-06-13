@@ -305,10 +305,10 @@ export function HeroSection() {
                                 </SelectTrigger>
                               </FormControl>
                               <SelectContent>
-                                <SelectItem value="Under ₹10,000">Under ₹10,000</SelectItem>
-                                <SelectItem value="₹10,000 – ₹20,000">₹10,000 – ₹20,000</SelectItem>
-                                <SelectItem value="₹20,000 – ₹50,000">₹20,000 – ₹50,000</SelectItem>
-                                <SelectItem value="₹50,000+">₹50,000+</SelectItem>
+                                <SelectItem value="Under ₹2,000">Under ₹2,000</SelectItem>
+                                <SelectItem value="₹2,000 – ₹5,000">₹2,000 – ₹5,000</SelectItem>
+                                <SelectItem value="₹5,000 – ₹10,000">₹5,000 – ₹10,000</SelectItem>
+                                <SelectItem value="₹10,000+">₹10,000+</SelectItem>
                               </SelectContent>
                             </Select>
                             <FormMessage className="text-xs" />
