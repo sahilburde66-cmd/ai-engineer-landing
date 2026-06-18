@@ -45,7 +45,7 @@ export function Footer() {
               Contact
             </p>
             <a
-              href="mailto:hello@adcdc.in"
+              href="mailto:sahilburde66@gmail.com"
               className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
             >
               <Mail className="w-4 h-4" />
